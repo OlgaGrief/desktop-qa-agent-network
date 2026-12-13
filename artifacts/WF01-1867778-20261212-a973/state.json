@@ -1,0 +1,937 @@
+{
+  "schema_version": "1.0",
+  "run_id": "WF01-1867778-20261212-a973",
+  "state_version": 36,
+  "workflow": "WF-01",
+  "mode": "PUBLISH",
+  "run_status": "COMPLETED",
+  "overall_status": "PASS",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "type": "Confluence",
+      "external_id": "1867778",
+      "url": "https://desktop-qa.example.invalid/wiki/spaces/229378/pages/1867778",
+      "version": 1,
+      "availability": "AVAILABLE"
+    }
+  ],
+  "stages": {
+    "intake": {
+      "status": "PASS",
+      "retries": 0
+    },
+    "review": {
+      "status": "PASS",
+      "self_refine": 1,
+      "version": 3,
+      "clarifications": [
+        "CLR-001",
+        "CLR-002",
+        "CLR-003",
+        "CLR-004",
+        "CLR-005",
+        "CLR-006"
+      ]
+    },
+    "task_design": {
+      "status": "PASS",
+      "self_refine": 1,
+      "version": 3
+    },
+    "test_design": {
+      "status": "PASS",
+      "self_refine": 1,
+      "version": 3
+    },
+    "report": {
+      "status": "PASS",
+      "self_refine": 1,
+      "version": 5
+    }
+  },
+  "quality_gates": {
+    "QG-01": "PASS",
+    "QG-02": "PASS",
+    "QG-03": "PASS",
+    "QG-04": "PASS"
+  },
+  "artifacts": {
+    "requirements_review.json": 3,
+    "task_design.json": 3,
+    "test_design.json": 3,
+    "summary.md": 5
+  },
+  "consistency_check": {
+    "status": "PASS",
+    "coverage": [
+      {
+        "requirement_id": "REQ-001",
+        "task_ids": [
+          "TASK-001"
+        ],
+        "test_case_ids": [
+          "TC-001"
+        ]
+      },
+      {
+        "requirement_id": "REQ-002",
+        "task_ids": [
+          "TASK-002"
+        ],
+        "test_case_ids": [
+          "TC-002"
+        ]
+      },
+      {
+        "requirement_id": "REQ-003",
+        "task_ids": [
+          "TASK-003"
+        ],
+        "test_case_ids": [
+          "TC-003"
+        ]
+      },
+      {
+        "requirement_id": "REQ-004",
+        "task_ids": [
+          "TASK-006"
+        ],
+        "test_case_ids": [
+          "TC-006",
+          "TC-007"
+        ]
+      },
+      {
+        "requirement_id": "REQ-005",
+        "task_ids": [
+          "TASK-004"
+        ],
+        "test_case_ids": [
+          "TC-004"
+        ]
+      },
+      {
+        "requirement_id": "REQ-006",
+        "task_ids": [
+          "TASK-005"
+        ],
+        "test_case_ids": [
+          "TC-005"
+        ]
+      },
+      {
+        "requirement_id": "REQ-007",
+        "task_ids": [
+          "TASK-007"
+        ],
+        "test_case_ids": [
+          "TC-008",
+          "TC-009",
+          "TC-010"
+        ]
+      },
+      {
+        "requirement_id": "REQ-008",
+        "task_ids": [
+          "TASK-008"
+        ],
+        "test_case_ids": [
+          "TC-011"
+        ]
+      }
+    ],
+    "discrepancies": [],
+    "traceability": {
+      "status": "PASS",
+      "covered": 8,
+      "total": 8
+    },
+    "acceptance_criteria_coverage": {
+      "status": "PASS",
+      "covered": 21,
+      "total": 21,
+      "matrix": [
+        {
+          "task_id": "TASK-001",
+          "criterion_number": 1,
+          "criterion": "Появляется предупреждение.",
+          "test_case_id": "TC-001",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-001",
+          "criterion_number": 2,
+          "criterion": "Второй экземпляр завершается.",
+          "test_case_id": "TC-001",
+          "steps": [
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-001",
+          "criterion_number": 3,
+          "criterion": "Первый остаётся работоспособным.",
+          "test_case_id": "TC-001",
+          "steps": [
+            3
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-002",
+          "criterion_number": 1,
+          "criterion": "Процесс завершается после штатного закрытия.",
+          "test_case_id": "TC-002",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-002",
+          "criterion_number": 2,
+          "criterion": "Приложение запускается снова.",
+          "test_case_id": "TC-002",
+          "steps": [
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-003",
+          "criterion_number": 1,
+          "criterion": "При первом запуске без сохранённых настроек в интерфейсе и действующей конфигурации автопроверка включена и интервал равен 60 минутам.",
+          "test_case_id": "TC-003",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-004",
+          "criterion_number": 1,
+          "criterion": "После нажатия «Сохранить» корректные значения флага и интервала действуют и сохранены.",
+          "test_case_id": "TC-004",
+          "steps": [
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-004",
+          "criterion_number": 2,
+          "criterion": "После перезапуска доступны сохранённые значения обоих параметров.",
+          "test_case_id": "TC-004",
+          "steps": [
+            3
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-005",
+          "criterion_number": 1,
+          "criterion": "Восстановление показывает включённую проверку и 60 минут.",
+          "test_case_id": "TC-005",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-005",
+          "criterion_number": 2,
+          "criterion": "До сохранения действуют и хранятся прежние настройки.",
+          "test_case_id": "TC-005",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-005",
+          "criterion_number": 3,
+          "criterion": "Кнопка «Сохранить» применяет и сохраняет восстановленные значения.",
+          "test_case_id": "TC-005",
+          "steps": [
+            3
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-006",
+          "criterion_number": 1,
+          "criterion": "Принимаются целые значения от 1 до 1440 минут включительно, в том числе 1 и 1440.",
+          "test_case_id": "TC-006",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-006",
+          "criterion_number": 2,
+          "criterion": "Пустое, дробное, нечисловое или выходящее за диапазон значение не применяется и не сохраняется. Действующие и ранее сохранённые настройки остаются прежними.",
+          "test_case_id": "TC-007",
+          "steps": [
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-006",
+          "criterion_number": 3,
+          "criterion": "Попытка сохранить изменённый флаг с некорректным интервалом оставляет оба ранее действующих и сохранённых параметра прежними.",
+          "test_case_id": "TC-007",
+          "steps": [
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-007",
+          "criterion_number": 1,
+          "criterion": "При старте в T и интервале I первая проверка начинается в [T+I,T+I+5 с].",
+          "test_case_id": "TC-008",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-007",
+          "criterion_number": 2,
+          "criterion": "Для каждой последующей проверки P — фактический момент запуска предыдущей проверки. При интервале I окно следующего запуска [P+I, P+I+5 секунд] включает обе границы. При I=60 с и P=63 с окно [123,128] с.",
+          "test_case_id": "TC-008",
+          "steps": [
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-007",
+          "criterion_number": 3,
+          "criterion": "После сохранения нового интервала J в S отсчёт начинается заново. Следующий старт в [S+J,S+J+5 с]. Оба конца каждого окна включены.",
+          "test_case_id": "TC-009",
+          "steps": [
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-007",
+          "criterion_number": 4,
+          "criterion": "При отключённой автопроверке новые проверки не запускаются.",
+          "test_case_id": "TC-010",
+          "steps": [
+            1,
+            2
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-008",
+          "criterion_number": 1,
+          "criterion": "Компоненты MAJOR, MINOR, PATCH сравниваются численно и последовательно до первого различия.",
+          "test_case_id": "TC-011",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-008",
+          "criterion_number": 2,
+          "criterion": "При совпадении всех трёх компонентов версии равны. 1.10.0 новее 1.2.9.",
+          "test_case_id": "TC-011",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        },
+        {
+          "task_id": "TASK-008",
+          "criterion_number": 3,
+          "criterion": "Если доступная версия новее установленной, приложение сообщает о наличии обновления. При равной или более старой версии сообщает об отсутствии новых обновлений.",
+          "test_case_id": "TC-011",
+          "steps": [
+            1
+          ],
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "publication": {
+    "jira": {
+      "project": "KAN",
+      "status": "PASS",
+      "artifact_version": 3,
+      "create": [
+        {
+          "id": "TASK-001",
+          "title": "Обработать запуск второго экземпляра DemoDesk"
+        },
+        {
+          "id": "TASK-002",
+          "title": "Завершать процесс DemoDesk при штатном закрытии"
+        },
+        {
+          "id": "TASK-003",
+          "title": "Задать значения по умолчанию для автоматической проверки обновлений"
+        },
+        {
+          "id": "TASK-004",
+          "title": "Применять и сохранять настройки проверки обновлений"
+        },
+        {
+          "id": "TASK-005",
+          "title": "Восстанавливать настройки по умолчанию с применением по кнопке «Сохранить»"
+        },
+        {
+          "id": "TASK-006",
+          "title": "Проверять допустимость интервала автоматической проверки"
+        },
+        {
+          "id": "TASK-007",
+          "title": "Запускать автоматические проверки по сохранённому интервалу"
+        },
+        {
+          "id": "TASK-008",
+          "title": "Сравнивать версии и сообщать о наличии обновления"
+        }
+      ],
+      "reuse": [],
+      "approval": {
+        "decision": "APPROVED",
+        "artifact_version": 3,
+        "project": "KAN",
+        "ids": [
+          "TASK-001",
+          "TASK-002",
+          "TASK-003",
+          "TASK-004",
+          "TASK-005",
+          "TASK-006",
+          "TASK-007",
+          "TASK-008"
+        ],
+        "source": "Согласие пользователя на публикацию всех 24 записей версии 3 запуска WF01-1867778-20261212-a973"
+      },
+      "confirmed_ids": [
+        "KAN-6",
+        "KAN-7",
+        "KAN-8",
+        "KAN-9",
+        "KAN-10",
+        "KAN-11",
+        "KAN-12",
+        "KAN-13"
+      ],
+      "duplicate_check": "CHECKED",
+      "reason": "Все согласованные записи подтверждены чтением.",
+      "operations": [
+        {
+          "id": "TASK-001",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-6",
+          "retries": 0,
+          "record_id": "10005"
+        },
+        {
+          "id": "TASK-002",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-7",
+          "retries": 0,
+          "record_id": "10006"
+        },
+        {
+          "id": "TASK-003",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-8",
+          "retries": 0,
+          "record_id": "10007"
+        },
+        {
+          "id": "TASK-004",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-9",
+          "retries": 0,
+          "record_id": "10008"
+        },
+        {
+          "id": "TASK-005",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-10",
+          "retries": 0,
+          "record_id": "10009"
+        },
+        {
+          "id": "TASK-006",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-11",
+          "retries": 0,
+          "record_id": "10010"
+        },
+        {
+          "id": "TASK-007",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-12",
+          "retries": 0,
+          "record_id": "10011"
+        },
+        {
+          "id": "TASK-008",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "KAN-13",
+          "retries": 0,
+          "record_id": "10012"
+        }
+      ]
+    },
+    "testomat": {
+      "project": "demodesk-multi-agent",
+      "status": "PASS",
+      "artifact_version": 3,
+      "create": [
+        {
+          "id": "TC-001",
+          "title": "Предупреждение и сохранение первого экземпляра при повторном запуске"
+        },
+        {
+          "id": "TC-002",
+          "title": "Штатное закрытие процесса и последующий запуск"
+        },
+        {
+          "id": "TC-003",
+          "title": "Значения настроек обновлений при первом запуске"
+        },
+        {
+          "id": "TC-004",
+          "title": "Применение настроек и сохранение после перезапуска"
+        },
+        {
+          "id": "TC-005",
+          "title": "Восстановление значений по умолчанию до и после сохранения"
+        },
+        {
+          "id": "TC-006",
+          "title": "Допустимые границы интервала"
+        },
+        {
+          "id": "TC-007",
+          "title": "Отклонение некорректного интервала"
+        },
+        {
+          "id": "TC-008",
+          "title": "Первая и последующие автоматические проверки"
+        },
+        {
+          "id": "TC-009",
+          "title": "Перезапуск отсчёта после сохранения интервала"
+        },
+        {
+          "id": "TC-010",
+          "title": "Отсутствие новых проверок при отключённой автопроверке"
+        },
+        {
+          "id": "TC-011",
+          "title": "Числовое сравнение версий и сообщение о результате"
+        },
+        {
+          "id": "TS-001",
+          "title": "Жизненный цикл DemoDesk"
+        },
+        {
+          "id": "TS-002",
+          "title": "Настройки DemoDesk"
+        },
+        {
+          "id": "TS-003",
+          "title": "Проверка обновлений DemoDesk"
+        },
+        {
+          "id": "TP-001",
+          "title": "DemoDesk Smoke"
+        },
+        {
+          "id": "TP-002",
+          "title": "DemoDesk Regression"
+        }
+      ],
+      "reuse": [],
+      "approval": {
+        "decision": "APPROVED",
+        "artifact_version": 3,
+        "project": "demodesk-multi-agent",
+        "ids": [
+          "TC-001",
+          "TC-002",
+          "TC-003",
+          "TC-004",
+          "TC-005",
+          "TC-006",
+          "TC-007",
+          "TC-008",
+          "TC-009",
+          "TC-010",
+          "TC-011",
+          "TS-001",
+          "TS-002",
+          "TS-003",
+          "TP-001",
+          "TP-002"
+        ],
+        "source": "Согласие пользователя на публикацию всех 24 записей версии 3 запуска WF01-1867778-20261212-a973"
+      },
+      "confirmed_ids": [
+        "e74c70a1",
+        "5316f444",
+        "5f0cd299",
+        "9a265b52",
+        "d3f5774d",
+        "ba1c82a7",
+        "3f0a2c24",
+        "807fc9b6",
+        "d1c2bfaa",
+        "168b9944",
+        "b3a4c6a2",
+        "932503b9",
+        "4a54d20e",
+        "0f0c9191",
+        "221ba0cc",
+        "d7fa8698"
+      ],
+      "permissions": "Пользователь подтвердил права CREATE для Test Cases, Test Suites и Test Plans в demodesk-multi-agent.",
+      "duplicate_check": "CHECKED",
+      "reason": "Все согласованные записи подтверждены чтением.",
+      "operations": [
+        {
+          "id": "TC-001",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "e74c70a1",
+          "retries": 0,
+          "record_id": "e74c70a1"
+        },
+        {
+          "id": "TC-002",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "5316f444",
+          "retries": 0,
+          "record_id": "5316f444"
+        },
+        {
+          "id": "TC-003",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "5f0cd299",
+          "retries": 0,
+          "record_id": "5f0cd299"
+        },
+        {
+          "id": "TC-004",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "9a265b52",
+          "retries": 0,
+          "record_id": "9a265b52"
+        },
+        {
+          "id": "TC-005",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "d3f5774d",
+          "retries": 0,
+          "record_id": "d3f5774d"
+        },
+        {
+          "id": "TC-006",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "ba1c82a7",
+          "retries": 0,
+          "record_id": "ba1c82a7"
+        },
+        {
+          "id": "TC-007",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "3f0a2c24",
+          "retries": 0,
+          "record_id": "3f0a2c24"
+        },
+        {
+          "id": "TC-008",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "807fc9b6",
+          "retries": 0,
+          "record_id": "807fc9b6"
+        },
+        {
+          "id": "TC-009",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "d1c2bfaa",
+          "retries": 0,
+          "record_id": "d1c2bfaa"
+        },
+        {
+          "id": "TC-010",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "168b9944",
+          "retries": 0,
+          "record_id": "168b9944"
+        },
+        {
+          "id": "TC-011",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "b3a4c6a2",
+          "retries": 0,
+          "record_id": "b3a4c6a2"
+        },
+        {
+          "id": "TS-001",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "932503b9",
+          "retries": 0,
+          "record_id": "932503b9",
+          "verified_members": [
+            "5316f444",
+            "e74c70a1"
+          ],
+          "verification": "Testomat tests.list: suite_id"
+        },
+        {
+          "id": "TS-002",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "4a54d20e",
+          "retries": 0,
+          "record_id": "4a54d20e",
+          "verified_members": [
+            "3f0a2c24",
+            "ba1c82a7",
+            "d3f5774d",
+            "9a265b52",
+            "5f0cd299"
+          ],
+          "verification": "Testomat tests.list: suite_id"
+        },
+        {
+          "id": "TS-003",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "0f0c9191",
+          "retries": 0,
+          "record_id": "0f0c9191",
+          "verified_members": [
+            "b3a4c6a2",
+            "168b9944",
+            "d1c2bfaa",
+            "807fc9b6"
+          ],
+          "verification": "Testomat tests.list: suite_id"
+        },
+        {
+          "id": "TP-001",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "221ba0cc",
+          "retries": 0,
+          "record_id": "221ba0cc",
+          "verified_members": [
+            "5316f444",
+            "5f0cd299",
+            "807fc9b6",
+            "b3a4c6a2"
+          ],
+          "verification": "UI: четыре ссылки на кейсы плана"
+        },
+        {
+          "id": "TP-002",
+          "action": "CREATE",
+          "status": "PASS",
+          "external_id": "d7fa8698",
+          "retries": 0,
+          "record_id": "d7fa8698",
+          "verified_members": [
+            "b3a4c6a2",
+            "168b9944",
+            "d1c2bfaa",
+            "807fc9b6",
+            "3f0a2c24",
+            "ba1c82a7",
+            "d3f5774d",
+            "9a265b52",
+            "5f0cd299",
+            "5316f444",
+            "e74c70a1"
+          ],
+          "verification": "UI: 11 tests; полный список проекта содержит ровно 11 уникальных кейсов"
+        }
+      ]
+    }
+  },
+  "blockers": [],
+  "errors": [],
+  "publication_history": [
+    {
+      "artifact_version": 1,
+      "decision": "Частичная публикация отклонена пользователем.",
+      "jira": [
+        "TASK-001",
+        "TASK-002",
+        "TASK-003",
+        "TASK-004",
+        "TASK-005"
+      ],
+      "testomat": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TS-001",
+        "TS-002",
+        "TP-001",
+        "TP-002"
+      ]
+    },
+    {
+      "artifact_version": 2,
+      "decision": "Пользователь отклонил публикацию v2 и запретил публикацию в этом запросе."
+    },
+    {
+      "artifact_version": 3,
+      "decision": "После закрытия QA-01–QA-10 пользователь подтвердил права Testomat и запросил согласование полного набора."
+    }
+  ],
+  "refinement_history": [
+    {
+      "gate": "QG-02",
+      "cycle": 1,
+      "initial_status": "FAIL",
+      "findings": [
+        "QA-01"
+      ],
+      "final_status": "PASS"
+    },
+    {
+      "gate": "QG-03",
+      "cycle": 1,
+      "initial_status": "FAIL",
+      "findings": [
+        "QA-02",
+        "QA-03",
+        "QA-04",
+        "QA-05",
+        "QA-06",
+        "QA-07"
+      ],
+      "final_status": "PASS"
+    },
+    {
+      "gate": "QG-01",
+      "cycle": 1,
+      "initial_status": "FAIL",
+      "findings": [
+        "QA-08"
+      ],
+      "final_status": "PASS"
+    },
+    {
+      "gate": "QG-04",
+      "cycle": 1,
+      "initial_status": "FAIL",
+      "findings": [
+        "QA-09",
+        "QA-10"
+      ],
+      "final_status": "PASS"
+    }
+  ],
+  "qa_findings": [
+    {
+      "id": "QA-01",
+      "status": "RESOLVED",
+      "evidence": "REQ-007, CLR-005 и TASK-007 задают отсчёт от фактического старта P."
+    },
+    {
+      "id": "QA-02",
+      "status": "RESOLVED",
+      "evidence": "TC-008 измеряет первое окно и вычисляет второе от P без повторов до нулевой задержки."
+    },
+    {
+      "id": "QA-03",
+      "status": "RESOLVED",
+      "evidence": "TC-003 считывает флаг и интервал в форме и действующей конфигурации."
+    },
+    {
+      "id": "QA-04",
+      "status": "RESOLVED",
+      "evidence": "TC-004, TC-005 и TC-009 явно читают состояния, указанные в ожидаемых результатах."
+    },
+    {
+      "id": "QA-05",
+      "status": "RESOLVED",
+      "evidence": "TC-007 меняет флаг и проверяет обе пары включено/60 до и сразу после попытки сохранения, затем после перезапуска."
+    },
+    {
+      "id": "QA-06",
+      "status": "RESOLVED",
+      "evidence": "TC-011 задаёт обе версии на учебном стенде Windows и Linux."
+    },
+    {
+      "id": "QA-07",
+      "status": "RESOLVED",
+      "evidence": "TC-011 использует 2.9.9 ↔ 10.0.0, прямые и обратные пары MINOR и PATCH и равную пару."
+    },
+    {
+      "id": "QA-08",
+      "status": "RESOLVED",
+      "evidence": "PRB-001 и PRB-002 связаны с существующими CLR; висячие ссылки на Q-001/Q-002 устранены."
+    },
+    {
+      "id": "QA-09",
+      "status": "RESOLVED",
+      "evidence": "Раздельно проверены связи по восьми требованиям и каждый критерий задачи по шагам и ожидаемым результатам."
+    },
+    {
+      "id": "QA-10",
+      "status": "RESOLVED",
+      "evidence": "Отсутствие подтверждения прав CREATE в Testomat зафиксировано как блокировка публикации."
+    }
+  ],
+  "publication_precheck": {
+    "status": "PASS",
+    "source_version": 1,
+    "artifact_versions": {
+      "requirements_review": 3,
+      "task_design": 3,
+      "test_design": 3
+    },
+    "jira_issues": 0,
+    "testomat_cases": 0,
+    "testomat_suites": 0,
+    "testomat_plans": 0,
+    "approval": "APPROVED"
+  }
+}

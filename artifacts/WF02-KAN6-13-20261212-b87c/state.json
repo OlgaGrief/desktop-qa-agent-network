@@ -1,0 +1,481 @@
+{
+  "schema_version": "1.0",
+  "run_id": "WF02-KAN6-13-20261212-b87c",
+  "state_version": 37,
+  "workflow": "WF-02",
+  "mode": "PUBLISH",
+  "run_status": "COMPLETED",
+  "overall_status": "PASS",
+  "sources": [
+    {
+      "id": "KAN-6",
+      "external_id": "KAN-6",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-6",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "KAN-7",
+      "external_id": "KAN-7",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-7",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "KAN-8",
+      "external_id": "KAN-8",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-8",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "KAN-9",
+      "external_id": "KAN-9",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-9",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "KAN-10",
+      "external_id": "KAN-10",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-10",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "KAN-11",
+      "external_id": "KAN-11",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-11",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "KAN-12",
+      "external_id": "KAN-12",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-12",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "KAN-13",
+      "external_id": "KAN-13",
+      "url": "https://desktop-qa.example.invalid/browse/KAN-13",
+      "version": "2026-12-12T17:26+0300",
+      "availability": "AVAILABLE",
+      "type": "Jira"
+    },
+    {
+      "id": "1867778",
+      "type": "Confluence",
+      "external_id": "1867778",
+      "url": "https://desktop-qa.example.invalid/wiki/spaces/229378/pages/1867778",
+      "version": 1,
+      "availability": "AVAILABLE"
+    }
+  ],
+  "stages": {
+    "source_retrieval": "PASS",
+    "task_design": "NOT RUN",
+    "requirements_review": "PASS",
+    "test_design": "PASS",
+    "final_report": "PASS",
+    "publication": "PASS"
+  },
+  "quality_gates": {
+    "QG-01": "PASS",
+    "QG-02": "NOT RUN",
+    "QG-03": "PASS",
+    "QG-04": "PASS"
+  },
+  "artifacts": {
+    "requirements_review.json": 1,
+    "test_design.json": 1,
+    "summary.md": 2
+  },
+  "consistency_check": {
+    "status": "NOT RUN",
+    "reason": "Сверка с проектированием задач применима только в WF-01."
+  },
+  "publication": {
+    "jira": {
+      "status": "NOT RUN"
+    },
+    "testomat": {
+      "project": "demodesk",
+      "status": "PASS",
+      "approval": {
+        "project": "demodesk",
+        "review_version": 1,
+        "test_design_version": 1,
+        "records": [
+          {
+            "id": "TS-01",
+            "title": "Жизненный цикл DemoDesk"
+          },
+          {
+            "id": "TS-02",
+            "title": "Настройки проверки обновлений"
+          },
+          {
+            "id": "TS-03",
+            "title": "Расписание автоматических проверок"
+          },
+          {
+            "id": "TS-04",
+            "title": "Сравнение версий DemoDesk"
+          },
+          {
+            "id": "TC-01",
+            "title": "Повторный запуск оставляет первый экземпляр работоспособным"
+          },
+          {
+            "id": "TC-02",
+            "title": "Штатное закрытие завершает процесс и допускает новый запуск"
+          },
+          {
+            "id": "TC-03",
+            "title": "Первый запуск устанавливает включённую проверку и интервал 60 минут"
+          },
+          {
+            "id": "TC-04",
+            "title": "Сохранение допустимых интервалов и флага между запусками"
+          },
+          {
+            "id": "TC-05",
+            "title": "Некорректный интервал сохраняет прежний флаг и интервал"
+          },
+          {
+            "id": "TC-06",
+            "title": "Восстановление значений по умолчанию требует сохранения"
+          },
+          {
+            "id": "TC-07",
+            "title": "Первая и последующие проверки укладываются в окна от фактического старта"
+          },
+          {
+            "id": "TC-08",
+            "title": "Сохранение нового интервала переносит ближайшую автопроверку"
+          },
+          {
+            "id": "TC-09",
+            "title": "Отключение автопроверки отменяет новые запуски"
+          },
+          {
+            "id": "TC-10",
+            "title": "Сообщение об обновлении соответствует числовому порядку версий"
+          },
+          {
+            "id": "TP-01",
+            "title": "Smoke"
+          },
+          {
+            "id": "TP-02",
+            "title": "Regression"
+          }
+        ],
+        "decision": "APPROVED",
+        "source": "Согласовываю публикацию всех 16 предложенных записей в Testomat demodesk."
+      },
+      "operations": [
+        {
+          "action": "CREATE",
+          "id": "TS-01",
+          "title": "Жизненный цикл DemoDesk",
+          "kind": "suites",
+          "status": "PASS",
+          "request": {},
+          "external_id": "d60950af"
+        },
+        {
+          "action": "CREATE",
+          "id": "TS-02",
+          "title": "Настройки проверки обновлений",
+          "kind": "suites",
+          "status": "PASS",
+          "request": {},
+          "external_id": "8b725696"
+        },
+        {
+          "action": "CREATE",
+          "id": "TS-03",
+          "title": "Расписание автоматических проверок",
+          "kind": "suites",
+          "status": "PASS",
+          "request": {},
+          "external_id": "be1bcd47"
+        },
+        {
+          "action": "CREATE",
+          "id": "TS-04",
+          "title": "Сравнение версий DemoDesk",
+          "kind": "suites",
+          "status": "PASS",
+          "request": {},
+          "external_id": "092dbfc4"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-01",
+          "title": "Повторный запуск оставляет первый экземпляр работоспособным",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "d60950af",
+            "state": "manual"
+          },
+          "external_id": "6b428cfe"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-02",
+          "title": "Штатное закрытие завершает процесс и допускает новый запуск",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "d60950af",
+            "state": "manual"
+          },
+          "external_id": "6c270d35"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-03",
+          "title": "Первый запуск устанавливает включённую проверку и интервал 60 минут",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "8b725696",
+            "state": "manual"
+          },
+          "external_id": "29ea176b"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-04",
+          "title": "Сохранение допустимых интервалов и флага между запусками",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "8b725696",
+            "state": "manual"
+          },
+          "external_id": "9551a0b4"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-05",
+          "title": "Некорректный интервал сохраняет прежний флаг и интервал",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "8b725696",
+            "state": "manual"
+          },
+          "external_id": "5ac7de4b"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-06",
+          "title": "Восстановление значений по умолчанию требует сохранения",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "8b725696",
+            "state": "manual"
+          },
+          "external_id": "44fc77dc"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-07",
+          "title": "Первая и последующие проверки укладываются в окна от фактического старта",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "be1bcd47"
+          },
+          "external_id": "73e0c8b3"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-08",
+          "title": "Сохранение нового интервала переносит ближайшую автопроверку",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "be1bcd47"
+          },
+          "external_id": "617651e5"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-09",
+          "title": "Отключение автопроверки отменяет новые запуски",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "be1bcd47"
+          },
+          "external_id": "273c0d01"
+        },
+        {
+          "action": "CREATE",
+          "id": "TC-10",
+          "title": "Сообщение об обновлении соответствует числовому порядку версий",
+          "kind": "tests",
+          "status": "PASS",
+          "request": {
+            "suite_id": "092dbfc4"
+          },
+          "external_id": "c233638f"
+        },
+        {
+          "action": "CREATE",
+          "id": "TP-01",
+          "title": "Smoke",
+          "kind": "plans",
+          "status": "PASS",
+          "request": {
+            "test_ids": [
+              "6c270d35",
+              "29ea176b",
+              "9551a0b4",
+              "c233638f"
+            ]
+          },
+          "external_id": "ffe72c73"
+        },
+        {
+          "action": "CREATE",
+          "id": "TP-02",
+          "title": "Regression",
+          "kind": "plans",
+          "status": "PASS",
+          "request": {
+            "test_ids": [
+              "6b428cfe",
+              "6c270d35",
+              "29ea176b",
+              "9551a0b4",
+              "5ac7de4b",
+              "44fc77dc",
+              "73e0c8b3",
+              "617651e5",
+              "273c0d01",
+              "c233638f"
+            ]
+          },
+          "external_id": "698c0c22"
+        }
+      ],
+      "review_version": 1,
+      "test_design_version": 1,
+      "proposed_create": [
+        {
+          "id": "TS-01",
+          "title": "Жизненный цикл DemoDesk"
+        },
+        {
+          "id": "TS-02",
+          "title": "Настройки проверки обновлений"
+        },
+        {
+          "id": "TS-03",
+          "title": "Расписание автоматических проверок"
+        },
+        {
+          "id": "TS-04",
+          "title": "Сравнение версий DemoDesk"
+        },
+        {
+          "id": "TC-01",
+          "title": "Повторный запуск оставляет первый экземпляр работоспособным"
+        },
+        {
+          "id": "TC-02",
+          "title": "Штатное закрытие завершает процесс и допускает новый запуск"
+        },
+        {
+          "id": "TC-03",
+          "title": "Первый запуск устанавливает включённую проверку и интервал 60 минут"
+        },
+        {
+          "id": "TC-04",
+          "title": "Сохранение допустимых интервалов и флага между запусками"
+        },
+        {
+          "id": "TC-05",
+          "title": "Некорректный интервал сохраняет прежний флаг и интервал"
+        },
+        {
+          "id": "TC-06",
+          "title": "Восстановление значений по умолчанию требует сохранения"
+        },
+        {
+          "id": "TC-07",
+          "title": "Первая и последующие проверки укладываются в окна от фактического старта"
+        },
+        {
+          "id": "TC-08",
+          "title": "Сохранение нового интервала переносит ближайшую автопроверку"
+        },
+        {
+          "id": "TC-09",
+          "title": "Отключение автопроверки отменяет новые запуски"
+        },
+        {
+          "id": "TC-10",
+          "title": "Сообщение об обновлении соответствует числовому порядку версий"
+        },
+        {
+          "id": "TP-01",
+          "title": "Smoke"
+        },
+        {
+          "id": "TP-02",
+          "title": "Regression"
+        }
+      ],
+      "reuse": [],
+      "preflight": {
+        "sources": "Актуальность 8 задач и v1 страницы подтверждена.",
+        "duplicates": "CHECKED",
+        "overlaps": [],
+        "connector": "demodesk доступен, операции создания тестов, наборов и планов предоставлены подключением.",
+        "server_write_result": "16 CREATE подтверждены чтением"
+      },
+      "pre_write_check": {
+        "jira": "8/8 unchanged",
+        "confluence": "v:1",
+        "catalog": "0 tests, 0 suites, 0 plans including hidden",
+        "project": "demodesk",
+        "gates": "PASS",
+        "overlaps": []
+      },
+      "plan_membership": "Переданы согласованные test_ids; GET плана не возвращает список участников."
+    }
+  },
+  "self_refine": {
+    "QG-01": 0,
+    "QG-03": 0,
+    "QG-04": 0
+  },
+  "retry": {
+    "source_reads": 0,
+    "creation": 0
+  },
+  "blockers": [],
+  "errors": [
+    {
+      "resolved": true,
+      "description": "При локальном сохранении результата TC-06 превышена длина команды Windows. Запись подтверждена чтением, состояние сохранено, повторного создания не было."
+    }
+  ]
+}
