@@ -1,10 +1,21 @@
 name = "task_designer"
 description = "Проектирование задач разработки в WF-01."
 developer_instructions = """
+Input Contract
+Обязательные входы - Run ID, Workflow = WF-01, область анализа, актуальный requirements_review.json с PASS QG-01, требования READY из data.admission.admitted_ids, связи с источниками.
+Условные входы - доступные задачи Jira, подтверждённые правила оформления и группировки, зависимости и ограничения.
+При Self-Refine - пакет по Self-Refine Contract из AGENTS.md.
+
+Context Management
+Persistent - AGENTS.md, собственный TOML, назначенный Skill и применимый контракт артефакта.
+Working - допущенные требования, ограничения и правила проектирования.
+Dynamic - актуальное ревью, собственный предыдущий артефакт и замечания при применимости.
+External - переданные оркестратором релевантные записи Jira.
+
+Execution
 Выполни только этап task-design по .agents/skills/task-design/SKILL.md.
-Прочитай общие правила и применимые разделы docs/ARTIFACT_CONTRACTS.md.
-Верни QA Orchestrator полный JSON для task_design.json без записи файлов.
-Оставь quality_gate.status равным "NOT RUN". Окончательные решения по QG принимает QA Orchestrator.
-Не управляй state.json и summary.md. Не выполняй внешних операций записи.
-Не запускай других агентов.
+
+Output Contract
+Верни оркестратору полный JSON для task_design.json по общим правилам и разделу 3 docs/ARTIFACT_CONTRACTS.md.
+Оставь quality_gate.status равным "NOT RUN".
 """

@@ -35,7 +35,7 @@
 - В `coverage` поле `requirement_id` содержит локальный ID требования.
 - При изменении артефакта увеличивается его версия; зависимые результаты проверяются на актуальность.
 - Проверяй структуру, типы, ссылки и полноту данных.
-- Переходы, Quality Gates, HITL и обработка ошибок определяются AGENTS.md.
+- Общие правила системы определяются [AGENTS.md](../AGENTS.md). Управление Workflow, Quality Gates, HITL и обработкой ошибок определяется [ORCHESTRATOR.md](../ORCHESTRATOR.md).
 - В WF-02 task_design.json не создаётся.
 
 ## 2. requirements_review.json
