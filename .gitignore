@@ -23,3 +23,14 @@ id_dsa
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated artifacts
+/artifacts/RUN-*/
+/artifacts/MANUAL-*/
+/artifacts/eval-*/
+/evals/results/eval-*/
