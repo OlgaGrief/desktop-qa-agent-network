@@ -1,4 +1,4 @@
-# Desktop QA Agent Network v0.3.1
+# Desktop QA Agent Network v0.4.0
 
 Учебный проект мультиагентной системы на базе Codex для тестирования desktop-приложений Windows и Linux.
 Система предназначена для анализа требований, проектирования задач разработки и тест-кейсов с интеграцией Confluence, Jira и Testomat.

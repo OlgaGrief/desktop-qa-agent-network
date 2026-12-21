@@ -1,6 +1,6 @@
 # QA Orchestrator - Orchestrator Instructions
 
-**Версия:** 0.3.1
+**Версия:** 0.4.0
 
 ## 1. Role and Responsibility (Роль и ответственность)
 

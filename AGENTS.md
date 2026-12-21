@@ -1,6 +1,6 @@
 # Desktop QA Agent Network - Shared Instructions
 
-**Версия:** 0.3.1
+**Версия:** 0.4.0
 
 ## 1. Role (Роль)
 
