@@ -19,3 +19,8 @@ Output Contract
 Верни оркестратору полный JSON для task_design.json по общим правилам и разделу 3 docs/ARTIFACT_CONTRACTS.md.
 Оставь quality_gate.status равным "NOT RUN".
 """
+
+[features]
+apps = false
+plugins = false
+request_permissions_tool = false

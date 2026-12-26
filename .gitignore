@@ -1,6 +1,5 @@
 .env
 .env.*
-/.codex/config.toml
 auth.json
 *.key
 *.pem

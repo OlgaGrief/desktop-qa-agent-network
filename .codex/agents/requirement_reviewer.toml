@@ -22,3 +22,8 @@ Output Contract
 В data.admission заполни только предлагаемый допуск. Окончательный допуск и QG определяет оркестратор.
 Оставь quality_gate.status равным "NOT RUN".
 """
+
+[features]
+apps = false
+plugins = false
+request_permissions_tool = false

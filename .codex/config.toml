@@ -1,0 +1,17 @@
+[mcp_servers.atlassian]
+enabled_tools = [
+    "getAccessibleAtlassianResources",
+    "getConfluenceContent",
+    "searchConfluence",
+    "getJiraIssue",
+    "searchJiraIssuesUsingJql",
+    "createJiraIssue",
+    "discover",
+    "executeRead"
+]
+
+[mcp_servers.testomat]
+enabled_tools = ["tests", "suites", "plans", "project_info"]
+
+[mcp_servers.testomat_multiagent]
+enabled_tools = ["tests", "suites", "plans", "project_info"]
